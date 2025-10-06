@@ -103,5 +103,5 @@ Feel free to fork the project and submit a pull request.
 
 For questions or feedback, reach out via:
 
-M Chandana
-📧 mandalapuchandana312@gmail.com
+PURUSHOTHAM S
+purushothamchowdhary146@gmail.com
